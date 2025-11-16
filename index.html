@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roopa Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Roopa P</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="toggle-theme">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div>
+        <h1>Hello, I'm <span>Roopa P</span></h1>
+        <p>BCA Student & Web Developer. I build clean, responsive websites and small web apps.</p>
+        <a href="#contact" class="btn">Hire Me</a>
+        <a href="Roopa_Resume.pdf" download class="btn">Download CV</a>
+      </div>
+      <div class="hero-image">
+        <img src="roopa-photo.jpg" alt="Roopa Photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a motivated BCA student with hands-on experience in building responsive websites and web apps. 
+      Skilled in HTML, CSS, JavaScript, MySQL, Python, and Java.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <div class="skill-list">
+      <div class="skill">HTML <span>90%</span></div>
+      <div class="skill">CSS <span>85%</span></div>
+      <div class="skill">JavaScript <span>80%</span></div>
+      <div class="skill">Python <span>70%</span></div>
+      <div class="skill">Java <span>75%</span></div>
+      <div class="skill">MySQL <span>80%</span></div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h2>Services</h2>
+    <div class="service-cards">
+      <div class="card">
+        <i class="fa-solid fa-code"></i>
+        <h3>Web Development</h3>
+        <p>Building responsive websites using HTML, CSS, JavaScript.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-mobile-screen"></i>
+        <h3>Web Apps</h3>
+        <p>Creating interactive and functional web applications.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-database"></i>
+        <h3>Database Management</h3>
+        <p>Designing and managing MySQL databases efficiently.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="social-links">
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Roopa P. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
